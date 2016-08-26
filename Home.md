@@ -1,5 +1,5 @@
-Welcome to the documentation of webpack.
+欢迎来到webpack的中文文档。
 
-# Browse the [documentation website](http://webpack.github.io/docs/)
+# 浏览请到这里 [文档网址](http://webpack.wiki)
 
-or read it in the github wiki: [[contents]]
+或者阅读在 github wiki: [[导航]]
